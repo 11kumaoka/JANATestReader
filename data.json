@@ -1,0 +1,2 @@
+{"SimTrackerHits":[{"cellID":1,"eDep":0.001,"time":10.5,"pathLength":1.2,"quality":0,"position":[1,2,3],"momentum":[0.1,0.2,0.3]}]}
+{"SimTrackerHits":[{"cellID":2,"eDep":0.005,"time":12.1,"pathLength":2.2,"quality":1,"position":[0,0,5],"momentum":[0.0,0.0,0.5]}]}
